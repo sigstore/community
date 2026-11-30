@@ -1,0 +1,7 @@
+customRoles:
+  - name: maintainer-plus-security-advisories
+    baseRole: maintain
+    description: Maintain repositories and manage security advisories (read, write, triage)
+    permissions:
+      - write_repository_advisories
+      - triage_repository_advisories

@@ -1162,8 +1162,6 @@ repositories:
     licenseTemplate: ""
     topics: []
     collaborators:
-      - username: Hayden-IO
-        permission: admin
       - username: bdehamer
         permission: push
     teams:

@@ -9,7 +9,6 @@ We have a [Pulumi's Open Source account](https://www.pulumi.com/pricing/open-sou
 
 Note:
   - `github-data/sigstore/bots.yaml` contains the bot users for the Sigstore Organization
-  - `github-data/sigstore/custom-roles.yaml` contains custom repository roles for the Sigstore Organization
   - `github-data/sigstore/users.yaml` contains all the Sigstore Org Members
   - `github-data/sigstore/repositories.yaml` contains all public/private repositories for Sigstore Organization (not included archived and forks).
   - `github-data/sigstore/teams.yaml` contains all teams.

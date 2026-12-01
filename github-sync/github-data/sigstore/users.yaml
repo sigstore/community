@@ -227,8 +227,6 @@ users:
         role: member
       - name: tuf-root-signing-staging-codeowners
         role: member
-      - name: security-response-team
-        role: member
       - name: timestamp-codeowners
         role: member
       - name: protobuf-specs-codeowners

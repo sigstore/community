@@ -251,9 +251,7 @@ users:
         role: member
   - username: hepwori
     role: member
-    teams:
-      - name: public-good-instance-team
-        role: member
+    teams: []
   - username: hirokuni-kitahara
     role: member
     teams:

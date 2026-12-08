@@ -224,11 +224,14 @@ repositories:
           - Check Whitespace
           - DCO
           - Do Not Submit
-          - Run PowerShell E2E tests
+          - Run PowerShell E2E tests (windows-latest)
+          - Run PowerShell E2E tests (windows-11-arm)
           - Run e2e tests
           - Run unit tests (macos-latest)
           - Run unit tests (ubuntu-latest)
+          - Run unit tests (ubuntu-26.04-arm)
           - Run unit tests (windows-latest)
+          - Run unit tests (windows-11-arm)
           - Verify Docgen
           - License and Vulnerability Scan / Scan dependencies for license compliance and vulnerabilities
           - license boilerplate check

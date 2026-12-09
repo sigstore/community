@@ -2007,6 +2007,8 @@ repositories:
         permission: push
       - username: loosebazooka
         permission: push
+      - username: steiza
+        permission: push
       - username: tnytown
         permission: triage
     teams:

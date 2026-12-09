@@ -3080,12 +3080,12 @@ repositories:
       - name: sigstore-oncall
         id: 6693572
         permission: maintainer-plus-security-advisories
-    #branchesProtection:
-    #  - pattern: main
-    #    enforceAdmins: true
-    #    dismissStaleReviews: true
-    #    requiredApprovingReviewCount: 1
-    #    requireLastPushApproval: true
-    #    statusChecks:
-    #      - DCO
+    branchesProtection:
+      - pattern: master
+        enforceAdmins: true
+        dismissStaleReviews: true
+        requiredApprovingReviewCount: 1
+        requireLastPushApproval: true
+        statusChecks:
+          - DCO
     webCommitSignoffRequired: true

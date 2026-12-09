@@ -3050,3 +3050,40 @@ repositories:
         dismissalRestrictions:
           - dep-maintainers
     webCommitSignoffRequired: true
+  - name: certificate-transparency-go
+    owner: sigstore
+    description: ""
+    homepageUrl: ""
+    defaultBranch: main
+    allowAutoMerge: true
+    allowMergeCommit: true
+    allowRebaseMerge: true
+    allowSquashMerge: true
+    archived: false
+    autoInit: false
+    deleteBranchOnMerge: false
+    hasDownloads: true
+    hasIssues: true
+    hasProjects: true
+    hasWiki: true
+    vulnerabilityAlerts: true
+    visibility: private
+    licenseTemplate: ""
+    topics: []
+    collaborators: []
+    teams:
+      - name: infrastructure-team
+        id: 14915800
+        permission: maintainer-plus-security-advisories
+      - name: sigstore-oncall
+        id: 6693572
+        permission: maintainer-plus-security-advisories
+    #branchesProtection:
+    #  - pattern: main
+    #    enforceAdmins: true
+    #    dismissStaleReviews: true
+    #    requiredApprovingReviewCount: 1
+    #    requireLastPushApproval: true
+    #    statusChecks:
+    #      - DCO
+    webCommitSignoffRequired: true

@@ -33,7 +33,8 @@ jobs:
         allow-unsafe-pr-checkout: true
         # Only the org data comes from the PR; stack config is fetched from the
         # base commit by the action.
-        sparse-checkout: github-sync/github-data
+        sparse-checkout: /github-sync/github-data/**/*.yaml
+        sparse-checkout-cone-mode: false
 
     - uses: pulumi/auth-actions@273044cc19e63ea565285da8edd4e059126a0bdb # v2.1.2
       id: pulumi-auth

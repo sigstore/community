@@ -531,8 +531,6 @@ repositories:
     collaborators:
       - username: cpanato
         permission: admin
-      - username: sigstore-bot
-        permission: push
     teams:
       - name: sigstore-release-team
         id: 4845328
@@ -587,8 +585,6 @@ repositories:
     licenseTemplate: ""
     topics: []
     collaborators:
-      - username: sigstore-bot
-        permission: push
       - username: loosebazooka
         permission: push
     teams:
@@ -1096,8 +1092,6 @@ repositories:
     collaborators:
       - username: hectorj2f
         permission: maintainer-plus-security-advisories
-      - username: sigstore-bot
-        permission: push
       - username: vaikas
         permission: admin
     teams:
@@ -1219,8 +1213,6 @@ repositories:
     collaborators:
       - username: miyunari
         permission: triage
-      - username: sigstore-bot
-        permission: triage
       - username: jeffwidman
         permission: triage
       - username: aaronlew02
@@ -1278,9 +1270,6 @@ repositories:
       - supply-chain
       - provenance
       - transparency-log
-    collaborators:
-      - username: sigstore-bot
-        permission: push
     teams:
       - name: rekor-codeowners
         id: 4721448
